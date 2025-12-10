@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SIP-2 Full Stack Web Development — Day wise Schedule</title>
+  <style>
+    :root{
+      --border:#2b5a5a;
+      --header-bg:#d9eef0;
+      --accent:#1f4e79;
+      --cell-bg:#eaf6f4;
+      --muted:#2f4f4f;
+      font-family: Inter, Roboto, "Segoe UI", Arial, sans-serif;
+    }
+    body{
+      margin:0;
+      background: #f7f9fb;
+      color:var(--muted);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      padding:24px;
+    }
+    .card{
+      max-width:900px;
+      width:100%;
+      background:white;
+      border:2px solid var(--border);
+      border-radius:6px;
+      box-shadow:0 6px 18px rgba(15,30,40,0.08);
+      overflow:hidden;
+    }
+    h1.title{
+      margin:0;
+      padding:14px 18px;
+      background:linear-gradient(90deg, #e9f3fb, #eefaf6);
+      border-bottom:2px solid var(--border);
+      text-align:center;
+      color:var(--accent);
+      font-size:18px;
+      font-weight:700;
+    }
+    .table-wrap{padding:18px}
+    table.schedule{
+      width:100%;
+      border-collapse:collapse;
+      table-layout:fixed;
+      font-size:14px;
+    }
+    table.schedule th, table.schedule td{
+      border:1px solid var(--border);
+      padding:12px 10px;
+      vertical-align:top;
+    }
+    table.schedule thead th{
+      background:var(--header-bg);
+      color:var(--accent);
+      font-weight:700;
+      text-align:center;
+    }
+    table.schedule thead th:first-child{width:12%;}
+    table.schedule thead th:nth-child(2){width:28%;}
+    table.schedule thead th:nth-child(3){width:60%;}
+
+    /* left number column style */
+    td.index{
+      background:var(--cell-bg);
+      text-align:center;
+      font-weight:700;
+      color:var(--accent);
+      width:6%;
+    }
+    td.day{
+      background: #f1fbfa;
+      color:var(--accent);
+      font-weight:700;
+    }
+    tr.note td{
+      background:#f7fbfb;
+      font-style:normal;
+      color:var(--muted);
+    }
+    /* responsive */
+    @media (max-width:720px){
+      table.schedule thead{display:none}
+      table.schedule, table.schedule tbody, table.schedule tr, table.schedule td{display:block;width:100%}
+      table.schedule tr{margin-bottom:12px}
+      table.schedule td{border-left:0;border-right:0}
+      td.index{display:inline-block;padding:8px 12px;border:1px solid var(--border);border-radius:6px;font-size:13px}
+      td.day{background:transparent;padding:6px 0}
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 class="title">SIP-2 Full Stack Web Development — Day wise Schedule</h1>
+    <div class="table-wrap">
+      <table class="schedule" role="table" aria-label="Day wise schedule">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Day(S)</th>
+            <th>Content/Activities</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="index">6.</td>
+            <td class="day">Day1: 08.12.2025</td>
+            <td>Introduction to Git &amp; GitHub + Version Control Basics</td>
+          </tr>
+          <tr>
+            <td class="index">7.</td>
+            <td class="day">Day2: 09.12.2025</td>
+            <td>Advanced Git, Branching, Pull Requests &amp; Collaboration Workflow</td>
+          </tr>
+          <tr>
+            <td class="index">8.</td>
+            <td class="day">Day3: 10.12.2025</td>
+            <td>Open Source Contribution &amp; Project Workflow on GitHub</td>
+          </tr>
+          <tr>
+            <td class="index">9.</td>
+            <td class="day">Day4: 11.12.2025</td>
+            <td>Frontend Essentials: HTML, CSS &amp; JavaScript Fundamentals</td>
+          </tr>
+          <tr>
+            <td class="index">10.</td>
+            <td class="day">Day5: 12.12.2025</td>
+            <td>AI Coding Tools &amp; Modern Development Techniques (GitHub Copilot, ChatGPT etc.)</td>
+          </tr>
+          <tr>
+            <td class="index">11.</td>
+            <td class="day">Day6: 15.12.2025</td>
+            <td>Backend Fundamentals: Node.js &amp; Express Basics</td>
+          </tr>
+          <tr>
+            <td class="index">12.</td>
+            <td class="day">Day7: 16.12.2025</td>
+            <td>Database Basics &amp; CRUD Operations (SQL/NoSQL)</td>
+          </tr>
+          <tr>
+            <td class="index">13.</td>
+            <td class="day">Day8: 17.12.2025</td>
+            <td>API Development &amp; Connecting Frontend with Backend</td>
+          </tr>
+          <tr>
+            <td class="index">14.</td>
+            <td class="day">Day9: 18.12.2025</td>
+            <td>Deployment, Hosting, and Portfolio Building (GitHub Pages / Cloud Platforms)</td>
+          </tr>
+          <tr>
+            <td class="index">15.</td>
+            <td class="day">Day10: 19.12.2025</td>
+            <td>Evaluation / Exhibition day</td>
+          </tr>
+          <tr class="note">
+            <td class="index">16.</td>
+            <td class="day">Use of tools, software, or hardware</td>
+            <td>Visual Studio Code, Git, GitHub, Node.js, database tools, browser dev tools, AI coding assistants, cloud deployment platforms.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
